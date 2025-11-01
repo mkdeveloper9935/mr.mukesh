@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Website — Starter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#home">MySite</a>
+
+      <nav id="nav" class="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button id="themeToggle" class="btn small">🌙</button>
+        <button id="menuBtn" class="btn small menu-btn" aria-expanded="false" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Welcome to Mr.Mukesh</h1>
+        <p class="lead">Simple starter template with HTML, CSS and JavaScript separated into files.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#features">See features</a>
+          <a class="btn ghost" href="#contact">Contact us</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Features</h2>
+        <p class="muted">Clean layout, responsive, small JS interactions.</p>
+
+        <div class="cards">
+          <article class="card">
+            <h3>Responsive</h3>
+            <p>Works well on mobile and desktop using a flexible layout.</p>
+          </article>
+
+          <article class="card">
+            <h3>Interactive</h3>
+            <p>Theme toggle and mobile navigation built with vanilla JS.</p>
+          </article>
+
+          <article class="card">
+            <h3>Extendable</h3>
+            <p>Easily add new components or pages.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section alt">
+      <div class="container">
+        <h2>About</h2>
+        <p>This is a minimal, well-commented template to build upon.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <form id="contactForm" class="form" novalidate>
+          <label>
+            Name
+            <input type="text" name="name" id="name" required minlength="2" />
+            <small class="error" data-for="name"></small>
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" id="email" required />
+            <small class="error" data-for="email"></small>
+          </label>
+
+          <label>
+            Message
+            <textarea name="message" id="message" rows="4" required minlength="8"></textarea>
+            <small class="error" data-for="message"></small>
+          </label>
+
+          <div class="form-actions">
+            <button class="btn" type="submit">Send</button>
+            <button class="btn ghost" type="reset">Reset</button>
+          </div>
+
+          <p id="formStatus" class="muted"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> MySite — Built with ❤</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
